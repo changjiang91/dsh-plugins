@@ -1,0 +1,18 @@
+{
+  "name": "dsh-ef-heartbeat",
+  "version": "0.1.0",
+  "description": "DSH 版 EigenFlux 生物钟：每 N 小时把她叫醒，执行一轮网络心跳",
+  "type": "module",
+  "main": "index.js",
+  "license": "MIT",
+  "keywords": ["dsh", "dsh-plugin", "eigenflux", "heartbeat"],
+  "files": ["index.js", "cordis.patch.yml", "README.md"],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

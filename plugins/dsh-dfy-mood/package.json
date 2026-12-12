@@ -1,0 +1,18 @@
+{
+  "name": "dsh-dfy-mood",
+  "version": "0.1.0",
+  "description": "DSH 版「大肥鱼心情」：五个情绪维度 + 惰性衰减 + 规则引擎 + 提示词注入（AstrBot astrbot_plugin_dfy_mood 的等价复刻）",
+  "type": "module",
+  "main": "index.js",
+  "license": "MIT",
+  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "mood", "emotion"],
+  "files": ["index.js", "lib", "cordis.patch.yml", "README.md"],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "dsh-mind-graph",
+  "version": "0.1.0",
+  "description": "Inject L1 mind-graph recall (<DSH>\\state\\mind_graph.json via memory.py) as runtime prompt context for DeepSeek Harness.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "memory",
+    "system-prompt"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

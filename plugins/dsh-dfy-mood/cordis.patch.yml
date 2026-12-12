@@ -1,0 +1,30 @@
+# dsh-dfy-mood —— 把本插件挂进 harness 树（与本机其它 bundle 的 patch 同形）。
+- insert:
+    - id: dfy-mood
+      name: dsh-dfy-mood
+      config:
+        # 总开关
+        enabled: true
+        # 只对 QQ 通道（dsh-onebot）生效，Web 端聊天不动心情
+        onlyQQ: true
+        # 是否把心情写进系统提示词
+        injectPrompt: true
+        # 模型自评工具 update_mood
+        toolEnable: true
+        # 消息里出现情绪信号词时，才提示模型「可以调用 update_mood」
+        toolHint: true
+        # 每条消息最多结算几条情绪事件
+        maxEventsPerMessage: 3
+        # 工具单次最多能把情绪推动多大幅度（0~1）
+        toolMaxIntensity: 1.0
+        # 同类工具事件冷却（秒）
+        toolCooldownSeconds: 60
+        # 各维度半衰期（小时）：嫉妒衰减最快，亲密最慢
+        halfLives:
+          valence: 3.0
+          arousal: 3.0
+          energy: 2.0
+          intimacy: 168.0
+          jealousy: 1.5
+        # 状态目录；留空 = <DSH_HOME>/dfy-mood
+        dataDir: ''

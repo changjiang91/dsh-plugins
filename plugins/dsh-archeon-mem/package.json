@@ -1,0 +1,24 @@
+{
+  "name": "dsh-archeon-mem",
+  "version": "0.1.0",
+  "description": "Cold/hot partitioned companion memory for DeepSeek Harness: persona continuity + recent details always on hand, old events recalled only when the user gives a cue.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "memory",
+    "companion",
+    "system-prompt"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+node_modules/
+*.db
+*.safetensors
+*.pt
+*.onnx
+models/
+.DS_Store
