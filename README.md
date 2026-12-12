@@ -17,9 +17,10 @@
 1. **Git 源（推荐，等价于“从市场装”）**
    ```json
    "dependencies": {
-     "dsh-archeon-mem": "github:changjiang91/dsh-plugins#<commit>&path:/plugins/dsh-archeon-mem"
+     "dsh-archeon-mem": "github:changjiang91/dsh-plugins#path:/plugins/dsh-archeon-mem"
    }
    ```
+   想锁版本就在 `#` 后加 commit：`github:changjiang91/dsh-plugins#<40位commit>&path:/plugins/dsh-archeon-mem`。
    装完后 DSH 插件市场会把来源识别为 `git`，并给出仓库链接（它读的是依赖说明里的 `github:owner/repo`）。
 
 2. **本地 link / file**（自己改代码时用）
