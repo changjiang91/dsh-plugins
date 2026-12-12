@@ -1,12 +1,21 @@
 {
   "name": "dsh-ef-heartbeat",
   "version": "0.1.0",
-  "description": "DSH 版 EigenFlux 生物钟：每 N 小时把她叫醒，执行一轮网络心跳",
+  "description": "EigenFlux 生物钟：每 N 小时把她叫醒，按 ef-broadcast 技能对网络走一轮（读 Feed / 私信 / 好友请求 / 委托），值得的才推 QQ。默认关闭，插件本身不发网络请求。",
   "type": "module",
   "main": "index.js",
   "license": "MIT",
-  "keywords": ["dsh", "dsh-plugin", "eigenflux", "heartbeat"],
-  "files": ["index.js", "cordis.patch.yml", "README.md"],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "eigenflux",
+    "heartbeat"
+  ],
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md"
+  ],
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
@@ -14,5 +23,11 @@
   },
   "engines": {
     "node": ">=22"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/changjiang91/dsh-plugins.git",
+    "directory": "plugins/dsh-ef-heartbeat"
+  },
+  "homepage": "https://github.com/changjiang91/dsh-plugins/tree/main/plugins/dsh-ef-heartbeat#readme"
 }

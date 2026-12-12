@@ -45,5 +45,11 @@
   },
   "engines": {
     "node": ">=20"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/changjiang91/dsh-plugins.git",
+    "directory": "plugins/dsh-draw-meme"
+  },
+  "homepage": "https://github.com/changjiang91/dsh-plugins/tree/main/plugins/dsh-draw-meme#readme"
 }

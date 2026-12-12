@@ -48,7 +48,8 @@
   "author": "thawline",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/thawline/dsh-memewiki.git"
+    "url": "git+https://github.com/changjiang91/dsh-plugins.git",
+    "directory": "plugins/dsh-memewiki"
   },
   "homepage": "https://github.com/thawline/dsh-memewiki#readme",
   "bugs": {

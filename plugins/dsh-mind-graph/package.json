@@ -1,7 +1,7 @@
 {
   "name": "dsh-mind-graph",
   "version": "0.1.0",
-  "description": "Inject L1 mind-graph recall (<DSH>\\state\\mind_graph.json via memory.py) as runtime prompt context for DeepSeek Harness.",
+  "description": "识海注入：按当前消息关键词（或全量 dump）把 mind_graph.json 里记过的旧事注进上下文，并明示「仅供参考、不是刚发生」。纯本地，不联网，失败静默。",
   "type": "module",
   "main": "index.js",
   "exports": {
@@ -19,5 +19,11 @@
     "bundle": {
       "patch": "./cordis.patch.yml"
     }
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/changjiang91/dsh-plugins.git",
+    "directory": "plugins/dsh-mind-graph"
+  },
+  "homepage": "https://github.com/changjiang91/dsh-plugins/tree/main/plugins/dsh-mind-graph#readme"
 }

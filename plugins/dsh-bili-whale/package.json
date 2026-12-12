@@ -48,5 +48,11 @@
   "license": "MIT",
   "dependencies": {
     "qrcode": "1.5.4"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/changjiang91/dsh-plugins.git",
+    "directory": "plugins/dsh-bili-whale"
+  },
+  "homepage": "https://github.com/changjiang91/dsh-plugins/tree/main/plugins/dsh-bili-whale#readme"
 }
