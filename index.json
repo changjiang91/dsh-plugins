@@ -1,0 +1,265 @@
+{
+  "format": 1,
+  "title": {
+    "en": "CJ DSH plugins",
+    "zh": "CJ 的 DSH 插件源"
+  },
+  "description": {
+    "en": "Locally authored DSH plugins published as installable market entries.",
+    "zh": "本机自研的 DSH 插件，作为市场可安装条目发布。"
+  },
+  "plugins": [
+    {
+      "name": "dsh-archeon-mem",
+      "title": {
+        "en": "dsh-archeon-mem",
+        "zh": "dsh-archeon-mem"
+      },
+      "description": {
+        "en": "Cold/hot partitioned companion memory for DeepSeek Harness: persona continuity + recent details always on hand, old events recalled only when the user gives a cue.",
+        "zh": "Cold/hot partitioned companion memory for DeepSeek Harness: persona continuity + recent details always on hand, old events recalled only when the user gives a cue."
+      },
+      "author": "changjiang91",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797091748,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/changjiang91/dsh-plugins",
+            "commit": "34a470a1dde96b97b9cf6c83f608d208c535ef63",
+            "path": "plugins/dsh-archeon-mem"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.1 <0.3.0"
+          }
+        }
+      ],
+      "defaultVersion": "0.1.0"
+    },
+    {
+      "name": "dsh-bili-saver",
+      "title": {
+        "en": "dsh-bili-saver",
+        "zh": "dsh-bili-saver"
+      },
+      "description": {
+        "en": "DSH 插件：省钱版「替你刷 B站」——两步式预算、字幕骨架、零 Python 依赖。",
+        "zh": "DSH 插件：省钱版「替你刷 B站」——两步式预算、字幕骨架、零 Python 依赖。"
+      },
+      "author": "changjiang91",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797091748,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/changjiang91/dsh-plugins",
+            "commit": "34a470a1dde96b97b9cf6c83f608d208c535ef63",
+            "path": "plugins/dsh-bili-saver"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.1 <0.3.0"
+          }
+        }
+      ],
+      "defaultVersion": "0.1.0"
+    },
+    {
+      "name": "dsh-bili-whale",
+      "title": {
+        "en": "dsh-bili-whale",
+        "zh": "dsh-bili-whale"
+      },
+      "description": {
+        "en": "养一条有日子的鱼：让 DSH 里的 agent 自己刷 B 站、看懂视频、写两本日记，把值得的 @ 你。设置里有「养鱼」完整设置页（27 项）+ 依赖体检 + cookie 写入 + 共享配置（与工具链同一份 bili-whale.config.json）。",
+        "zh": "养一条有日子的鱼：让 DSH 里的 agent 自己刷 B 站、看懂视频、写两本日记，把值得的 @ 你。设置里有「养鱼」完整设置页（27 项）+ 依赖体检 + cookie 写入 + 共享配置（与工具链同一份 bili-whale.config.json）。"
+      },
+      "author": "changjiang91",
+      "versions": [
+        {
+          "version": "0.4.6",
+          "publishTimestamp": 1797091748,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/changjiang91/dsh-plugins",
+            "commit": "34a470a1dde96b97b9cf6c83f608d208c535ef63",
+            "path": "plugins/dsh-bili-whale"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.1 <0.3.0"
+          }
+        }
+      ],
+      "defaultVersion": "0.4.6"
+    },
+    {
+      "name": "dsh-dfy-mood",
+      "title": {
+        "en": "dsh-dfy-mood",
+        "zh": "dsh-dfy-mood"
+      },
+      "description": {
+        "en": "DSH 版「大肥鱼心情」：五个情绪维度 + 惰性衰减 + 规则引擎 + 提示词注入（AstrBot astrbot_plugin_dfy_mood 的等价复刻）",
+        "zh": "DSH 版「大肥鱼心情」：五个情绪维度 + 惰性衰减 + 规则引擎 + 提示词注入（AstrBot astrbot_plugin_dfy_mood 的等价复刻）"
+      },
+      "author": "changjiang91",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797091748,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/changjiang91/dsh-plugins",
+            "commit": "34a470a1dde96b97b9cf6c83f608d208c535ef63",
+            "path": "plugins/dsh-dfy-mood"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.1 <0.3.0"
+          }
+        }
+      ],
+      "defaultVersion": "0.1.0"
+    },
+    {
+      "name": "dsh-draw-meme",
+      "title": {
+        "en": "dsh-draw-meme",
+        "zh": "dsh-draw-meme"
+      },
+      "description": {
+        "en": "表情包绘制（dsh-draw-meme）：装完就能让大肥鱼自己画表情包。一句话出图、自动压暗加字、进表情库，不需要 ComfyUI。",
+        "zh": "表情包绘制（dsh-draw-meme）：装完就能让大肥鱼自己画表情包。一句话出图、自动压暗加字、进表情库，不需要 ComfyUI。"
+      },
+      "author": "changjiang91",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "publishTimestamp": 1797091748,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/changjiang91/dsh-plugins",
+            "commit": "34a470a1dde96b97b9cf6c83f608d208c535ef63",
+            "path": "plugins/dsh-draw-meme"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.1 <0.3.0"
+          }
+        }
+      ],
+      "defaultVersion": "1.0.2"
+    },
+    {
+      "name": "dsh-ef-heartbeat",
+      "title": {
+        "en": "dsh-ef-heartbeat",
+        "zh": "dsh-ef-heartbeat"
+      },
+      "description": {
+        "en": "DSH 版 EigenFlux 生物钟：每 N 小时把她叫醒，执行一轮网络心跳",
+        "zh": "DSH 版 EigenFlux 生物钟：每 N 小时把她叫醒，执行一轮网络心跳"
+      },
+      "author": "changjiang91",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797091748,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/changjiang91/dsh-plugins",
+            "commit": "34a470a1dde96b97b9cf6c83f608d208c535ef63",
+            "path": "plugins/dsh-ef-heartbeat"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.1 <0.3.0"
+          }
+        }
+      ],
+      "defaultVersion": "0.1.0"
+    },
+    {
+      "name": "dsh-memewiki",
+      "title": {
+        "en": "dsh-memewiki",
+        "zh": "dsh-memewiki"
+      },
+      "description": {
+        "en": "梗百科：6792 条梗/黑话词库，自动查梗并注入上下文，不让模型硬猜。支持一键下载社区最新词库、提交新梗，与社区共创。",
+        "zh": "梗百科：6792 条梗/黑话词库，自动查梗并注入上下文，不让模型硬猜。支持一键下载社区最新词库、提交新梗，与社区共创。"
+      },
+      "author": "thawline",
+      "versions": [
+        {
+          "version": "0.1.20",
+          "publishTimestamp": 1797091748,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/changjiang91/dsh-plugins",
+            "commit": "34a470a1dde96b97b9cf6c83f608d208c535ef63",
+            "path": "plugins/dsh-memewiki"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.1 <0.3.0"
+          }
+        }
+      ],
+      "defaultVersion": "0.1.20"
+    },
+    {
+      "name": "dsh-mind-graph",
+      "title": {
+        "en": "dsh-mind-graph",
+        "zh": "dsh-mind-graph"
+      },
+      "description": {
+        "en": "Inject L1 mind-graph recall (<DSH>\\state\\mind_graph.json via memory.py) as runtime prompt context for DeepSeek Harness.",
+        "zh": "Inject L1 mind-graph recall (<DSH>\\state\\mind_graph.json via memory.py) as runtime prompt context for DeepSeek Harness."
+      },
+      "author": "changjiang91",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797091748,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/changjiang91/dsh-plugins",
+            "commit": "34a470a1dde96b97b9cf6c83f608d208c535ef63",
+            "path": "plugins/dsh-mind-graph"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.1 <0.3.0"
+          }
+        }
+      ],
+      "defaultVersion": "0.1.0"
+    },
+    {
+      "name": "dsh-persona-memory",
+      "title": {
+        "en": "dsh-persona-memory",
+        "zh": "dsh-persona-memory"
+      },
+      "description": {
+        "en": "DSH 插件：人格蒸馏 + 日记。原料天天攒、人格按周期定型，日记记她主观在意的几件事。",
+        "zh": "DSH 插件：人格蒸馏 + 日记。原料天天攒、人格按周期定型，日记记她主观在意的几件事。"
+      },
+      "author": "changjiang91",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797091748,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/changjiang91/dsh-plugins",
+            "commit": "34a470a1dde96b97b9cf6c83f608d208c535ef63",
+            "path": "plugins/dsh-persona-memory"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.1 <0.3.0"
+          }
+        }
+      ],
+      "defaultVersion": "0.1.0"
+    }
+  ]
+}
