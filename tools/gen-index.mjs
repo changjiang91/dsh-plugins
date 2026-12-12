@@ -22,7 +22,9 @@ for (const dir of fs.readdirSync(root, { withFileTypes: true })) {
     name: pkg.name,
     title: { en: pkg.name, zh: pkg.name },
     description: {
-      en: pkg.description || pkg.name,
+      en: /[\u4e00-\u9fff]/.test(pkg.description || '')
+        ? `DSH plugin ${pkg.name} (Chinese description follows in zh)`
+        : pkg.description || pkg.name,
       zh: pkg.description || pkg.name,
     },
     author: pkg.author?.name || pkg.author || owner,

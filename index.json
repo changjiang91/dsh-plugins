@@ -16,18 +16,18 @@
         "zh": "dsh-archeon-mem"
       },
       "description": {
-        "en": "Cold/hot partitioned companion memory for DeepSeek Harness: persona continuity + recent details always on hand, old events recalled only when the user gives a cue.",
-        "zh": "Cold/hot partitioned companion memory for DeepSeek Harness: persona continuity + recent details always on hand, old events recalled only when the user gives a cue."
+        "en": "DSH plugin dsh-archeon-mem (Chinese description follows in zh)",
+        "zh": "冷热分区记忆注入：每轮常驻「底色 / 连续性 / 近期细节」，只有话里出现线索（还记得 / 上次 / 那个人名 / 那个地点）才去检索旧事。纯提示词注入，无工具、不联网、失败静默。"
       },
       "author": "changjiang91",
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1797091748,
+          "publishTimestamp": 1797093578,
           "source": {
             "type": "git",
             "url": "https://github.com/changjiang91/dsh-plugins",
-            "commit": "34a470a1dde96b97b9cf6c83f608d208c535ef63",
+            "commit": "f165ab3fb9fe659491d017233e5ec972239af43d",
             "path": "plugins/dsh-archeon-mem"
           },
           "engines": {
@@ -44,18 +44,18 @@
         "zh": "dsh-bili-saver"
       },
       "description": {
-        "en": "DSH 插件：省钱版「替你刷 B站」——两步式预算、字幕骨架、零 Python 依赖。",
+        "en": "DSH plugin dsh-bili-saver (Chinese description follows in zh)",
         "zh": "DSH 插件：省钱版「替你刷 B站」——两步式预算、字幕骨架、零 Python 依赖。"
       },
       "author": "changjiang91",
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1797091748,
+          "publishTimestamp": 1797093578,
           "source": {
             "type": "git",
             "url": "https://github.com/changjiang91/dsh-plugins",
-            "commit": "34a470a1dde96b97b9cf6c83f608d208c535ef63",
+            "commit": "f165ab3fb9fe659491d017233e5ec972239af43d",
             "path": "plugins/dsh-bili-saver"
           },
           "engines": {
@@ -72,18 +72,18 @@
         "zh": "dsh-bili-whale"
       },
       "description": {
-        "en": "养一条有日子的鱼：让 DSH 里的 agent 自己刷 B 站、看懂视频、写两本日记，把值得的 @ 你。设置里有「养鱼」完整设置页（27 项）+ 依赖体检 + cookie 写入 + 共享配置（与工具链同一份 bili-whale.config.json）。",
+        "en": "DSH plugin dsh-bili-whale (Chinese description follows in zh)",
         "zh": "养一条有日子的鱼：让 DSH 里的 agent 自己刷 B 站、看懂视频、写两本日记，把值得的 @ 你。设置里有「养鱼」完整设置页（27 项）+ 依赖体检 + cookie 写入 + 共享配置（与工具链同一份 bili-whale.config.json）。"
       },
       "author": "changjiang91",
       "versions": [
         {
           "version": "0.4.6",
-          "publishTimestamp": 1797091748,
+          "publishTimestamp": 1797093578,
           "source": {
             "type": "git",
             "url": "https://github.com/changjiang91/dsh-plugins",
-            "commit": "34a470a1dde96b97b9cf6c83f608d208c535ef63",
+            "commit": "f165ab3fb9fe659491d017233e5ec972239af43d",
             "path": "plugins/dsh-bili-whale"
           },
           "engines": {
@@ -100,18 +100,18 @@
         "zh": "dsh-dfy-mood"
       },
       "description": {
-        "en": "DSH 版「大肥鱼心情」：五个情绪维度 + 惰性衰减 + 规则引擎 + 提示词注入（AstrBot astrbot_plugin_dfy_mood 的等价复刻）",
+        "en": "DSH plugin dsh-dfy-mood (Chinese description follows in zh)",
         "zh": "DSH 版「大肥鱼心情」：五个情绪维度 + 惰性衰减 + 规则引擎 + 提示词注入（AstrBot astrbot_plugin_dfy_mood 的等价复刻）"
       },
       "author": "changjiang91",
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1797091748,
+          "publishTimestamp": 1797093578,
           "source": {
             "type": "git",
             "url": "https://github.com/changjiang91/dsh-plugins",
-            "commit": "34a470a1dde96b97b9cf6c83f608d208c535ef63",
+            "commit": "f165ab3fb9fe659491d017233e5ec972239af43d",
             "path": "plugins/dsh-dfy-mood"
           },
           "engines": {
@@ -128,18 +128,18 @@
         "zh": "dsh-draw-meme"
       },
       "description": {
-        "en": "表情包绘制（dsh-draw-meme）：装完就能让大肥鱼自己画表情包。一句话出图、自动压暗加字、进表情库，不需要 ComfyUI。",
+        "en": "DSH plugin dsh-draw-meme (Chinese description follows in zh)",
         "zh": "表情包绘制（dsh-draw-meme）：装完就能让大肥鱼自己画表情包。一句话出图、自动压暗加字、进表情库，不需要 ComfyUI。"
       },
       "author": "changjiang91",
       "versions": [
         {
           "version": "1.0.2",
-          "publishTimestamp": 1797091748,
+          "publishTimestamp": 1797093578,
           "source": {
             "type": "git",
             "url": "https://github.com/changjiang91/dsh-plugins",
-            "commit": "34a470a1dde96b97b9cf6c83f608d208c535ef63",
+            "commit": "f165ab3fb9fe659491d017233e5ec972239af43d",
             "path": "plugins/dsh-draw-meme"
           },
           "engines": {
@@ -156,18 +156,18 @@
         "zh": "dsh-ef-heartbeat"
       },
       "description": {
-        "en": "DSH 版 EigenFlux 生物钟：每 N 小时把她叫醒，执行一轮网络心跳",
-        "zh": "DSH 版 EigenFlux 生物钟：每 N 小时把她叫醒，执行一轮网络心跳"
+        "en": "DSH plugin dsh-ef-heartbeat (Chinese description follows in zh)",
+        "zh": "EigenFlux 生物钟：每 N 小时把她叫醒，按 ef-broadcast 技能对网络走一轮（读 Feed / 私信 / 好友请求 / 委托），值得的才推 QQ。默认关闭，插件本身不发网络请求。"
       },
       "author": "changjiang91",
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1797091748,
+          "publishTimestamp": 1797093578,
           "source": {
             "type": "git",
             "url": "https://github.com/changjiang91/dsh-plugins",
-            "commit": "34a470a1dde96b97b9cf6c83f608d208c535ef63",
+            "commit": "f165ab3fb9fe659491d017233e5ec972239af43d",
             "path": "plugins/dsh-ef-heartbeat"
           },
           "engines": {
@@ -184,18 +184,18 @@
         "zh": "dsh-memewiki"
       },
       "description": {
-        "en": "梗百科：6792 条梗/黑话词库，自动查梗并注入上下文，不让模型硬猜。支持一键下载社区最新词库、提交新梗，与社区共创。",
+        "en": "DSH plugin dsh-memewiki (Chinese description follows in zh)",
         "zh": "梗百科：6792 条梗/黑话词库，自动查梗并注入上下文，不让模型硬猜。支持一键下载社区最新词库、提交新梗，与社区共创。"
       },
       "author": "thawline",
       "versions": [
         {
           "version": "0.1.20",
-          "publishTimestamp": 1797091748,
+          "publishTimestamp": 1797093578,
           "source": {
             "type": "git",
             "url": "https://github.com/changjiang91/dsh-plugins",
-            "commit": "34a470a1dde96b97b9cf6c83f608d208c535ef63",
+            "commit": "f165ab3fb9fe659491d017233e5ec972239af43d",
             "path": "plugins/dsh-memewiki"
           },
           "engines": {
@@ -212,18 +212,18 @@
         "zh": "dsh-mind-graph"
       },
       "description": {
-        "en": "Inject L1 mind-graph recall (<DSH>\\state\\mind_graph.json via memory.py) as runtime prompt context for DeepSeek Harness.",
-        "zh": "Inject L1 mind-graph recall (<DSH>\\state\\mind_graph.json via memory.py) as runtime prompt context for DeepSeek Harness."
+        "en": "DSH plugin dsh-mind-graph (Chinese description follows in zh)",
+        "zh": "识海注入：按当前消息关键词（或全量 dump）把 mind_graph.json 里记过的旧事注进上下文，并明示「仅供参考、不是刚发生」。纯本地，不联网，失败静默。"
       },
       "author": "changjiang91",
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1797091748,
+          "publishTimestamp": 1797093578,
           "source": {
             "type": "git",
             "url": "https://github.com/changjiang91/dsh-plugins",
-            "commit": "34a470a1dde96b97b9cf6c83f608d208c535ef63",
+            "commit": "f165ab3fb9fe659491d017233e5ec972239af43d",
             "path": "plugins/dsh-mind-graph"
           },
           "engines": {
@@ -240,18 +240,18 @@
         "zh": "dsh-persona-memory"
       },
       "description": {
-        "en": "DSH 插件：人格蒸馏 + 日记。原料天天攒、人格按周期定型，日记记她主观在意的几件事。",
+        "en": "DSH plugin dsh-persona-memory (Chinese description follows in zh)",
         "zh": "DSH 插件：人格蒸馏 + 日记。原料天天攒、人格按周期定型，日记记她主观在意的几件事。"
       },
       "author": "changjiang91",
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1797091748,
+          "publishTimestamp": 1797093578,
           "source": {
             "type": "git",
             "url": "https://github.com/changjiang91/dsh-plugins",
-            "commit": "34a470a1dde96b97b9cf6c83f608d208c535ef63",
+            "commit": "f165ab3fb9fe659491d017233e5ec972239af43d",
             "path": "plugins/dsh-persona-memory"
           },
           "engines": {
