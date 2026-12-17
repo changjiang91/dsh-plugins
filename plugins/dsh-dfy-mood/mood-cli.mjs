@@ -4,7 +4,7 @@
  *
  * 用法：
  *   node mood-cli.mjs            列出所有会话的当前心情（自带衰减）
- *   node mood-cli.mjs --qq 10001   只看某个人
+ *   node mood-cli.mjs --qq <QQ号>      只看某个人
  *   node mood-cli.mjs --json     输出原始 JSON
  */
 

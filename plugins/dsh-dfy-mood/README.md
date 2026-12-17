@@ -15,7 +15,7 @@ AstrBot 插件 [`astrbot_plugin_dfy_mood`](https://github.com/lovernick/astrbot_
 ## 与 AstrBot 版的差异
 
 1. 没有 WebUI 心情面板（DSH 侧没有对应扩展点），改为 `mood-state.json` + `mood-events.jsonl` 落盘；
-2. 会话键取「说话人 QQ 号」（`qq:10001`）：私聊与群聊里同一个人共享一份心情，群聊零上下文也不会丢状态；AstrBot 用的是 `platform:sender_id`，语义等价；
+2. 会话键取「说话人 QQ 号」（`qq:123456789`）：私聊与群聊里同一个人共享一份心情，群聊零上下文也不会丢状态；AstrBot 用的是 `platform:sender_id`，语义等价；
 3. 只跟踪 QQ 通道消息（`dsh-onebot` 的 source 或 `<user_message>` 包裹），Web 端聊天不参与。
 
 ## 数据在哪
@@ -26,8 +26,9 @@ AstrBot 插件 [`astrbot_plugin_dfy_mood`](https://github.com/lovernick/astrbot_
 查看：
 
 ```powershell
-node C:\Users\<user>\.dsh\local-packages\dsh-dfy-mood\mood-cli.mjs
-node C:\Users\<user>\.dsh\local-packages\dsh-dfy-mood\mood-cli.mjs --qq 10001
+# 把 <插件目录> 换成你放插件的位置，<你的QQ号> 换成要查的人
+node <插件目录>\mood-cli.mjs
+node <插件目录>\mood-cli.mjs --qq <你的QQ号>
 ```
 
 ## 配置

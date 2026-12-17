@@ -28,8 +28,9 @@ const DEFAULTS = {
   enabled: false,
   everyHours: 12,
   sessionId: 'ef-heartbeat',
-  cwd: 'C:/Users/<user>',
-  notifyScript: 'C:/Users/<user>/.dsh/bin/bili-to-qq.mjs',
+  // 按当前用户主目录推导，不写死某个人的路径
+  cwd: homedir(),
+  notifyScript: join(homedir(), '.dsh', 'bin', 'bili-to-qq.mjs'),
 }
 
 function mergeConfig(raw) {

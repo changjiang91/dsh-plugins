@@ -10,6 +10,7 @@
         everyHours: 12
         # 她自己的专属会话（跨天保留上下文，别每天新建）
         sessionId: ef-heartbeat
-        cwd: 'C:/Users/<user>'
-        # 往 QQ 推消息用的脚本（复用养鱼插件那条通道）
-        notifyScript: 'C:/Users/<user>/.dsh/bin/bili-to-qq.mjs'
+        # 会话工作目录；留空 = 当前用户主目录
+        cwd: ''
+        # 往 QQ 推消息用的脚本；留空 = <主目录>/.dsh/bin/bili-to-qq.mjs
+        notifyScript: ''

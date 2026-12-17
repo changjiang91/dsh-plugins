@@ -5,13 +5,14 @@
 
 import { rmSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
+import { fileURLToPath } from 'node:url'
 
-const root = 'C:/Users/<user>/.dsh/local-packages/dsh-dfy-mood'
+const root = fileURLToPath(new URL('.', import.meta.url)).replace(/[\\/]$/, '')
 process.env.DSH_HOME = join(root, '.test-home')
 const stateDir = join(process.env.DSH_HOME, 'dfy-mood')
 rmSync(join(root, '.test-home'), { recursive: true, force: true })
 
-const { apply } = await import('file:///C:/Users/<user>/.dsh/local-packages/dsh-dfy-mood/index.js')
+const { apply } = await import(new URL('./index.js', import.meta.url).href)
 
 const handlers = {}
 const tools = []

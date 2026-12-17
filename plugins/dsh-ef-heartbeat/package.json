@@ -1,7 +1,6 @@
 {
   "name": "dsh-ef-heartbeat",
-  "version": "0.1.0",
-  "description": "EigenFlux 生物钟：每 N 小时把她叫醒，按 ef-broadcast 技能对网络走一轮（读 Feed / 私信 / 好友请求 / 委托），值得的才推 QQ。默认关闭，插件本身不发网络请求。",
+  "description": "DSH 版 EigenFlux 生物钟：每 N 小时把她叫醒，执行一轮网络心跳",
   "type": "module",
   "main": "index.js",
   "license": "MIT",
@@ -24,10 +23,17 @@
   "engines": {
     "node": ">=22"
   },
+  "author": {
+    "name": "changjiang91",
+    "email": "changjiang91@users.noreply.github.com"
+  },
+  "homepage": "https://github.com/changjiang91/dsh-ef-heartbeat#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/changjiang91/dsh-plugins.git",
-    "directory": "plugins/dsh-ef-heartbeat"
+    "url": "git+https://github.com/changjiang91/dsh-ef-heartbeat.git"
   },
-  "homepage": "https://github.com/changjiang91/dsh-plugins/tree/main/plugins/dsh-ef-heartbeat#readme"
+  "bugs": {
+    "url": "https://github.com/changjiang91/dsh-ef-heartbeat/issues"
+  },
+  "version": "0.1.2"
 }
