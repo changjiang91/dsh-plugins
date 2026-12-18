@@ -142,7 +142,7 @@ git add models/dafeiyu_v24.safetensors
 **2. 放 Release 附件（仓库里不带权重）**
 
 `.gitignore` 默认已经忽略 `models/*.safetensors`。把 LoRA 传成 Release 资产，
-装机的人下载 → 解压 → 放进 `models/`（步骤见上面「怎么装这个 LoRA」）。少了它插件照样能跑，只是画出来的不是大肥鱼。
+装机的人下载 → 直接放进 `models/`（不用解压，步骤见上面「怎么装这个 LoRA」）。少了它插件照样能跑，只是画出来的不是大肥鱼。
 
 `.gitignore` 已经排掉：`out/`、`tmp/`、`torchinductor_*/`、`__pycache__/`、`*.bak*`、`models/*.safetensors`。
 
