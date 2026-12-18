@@ -1,9 +1,0 @@
-# 插件自己声明的挂载点。id 必须等于 index.js 里的 export const name。
-- insert:
-    - id: archeon-mem
-      name: dsh-archeon-mem
-      config:
-        enabled: true
-        hotChars: 3000
-        recallChars: 1500
-        cacheMs: 20000
