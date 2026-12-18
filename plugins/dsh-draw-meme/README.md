@@ -176,17 +176,16 @@ LoRA（`dafeiyu_v24.safetensors`，456M）没跟仓库走——GitHub 单文件�
 
 ### 怎么装这个 LoRA（必看）
 
-1. 打开仓库的 **Releases** 页面（右边栏）
-2. 下载 `dafeiyu_v24.zip`（456M）
-3. **解压**，里面是 `dafeiyu_v24.safetensors`
-4. 把它放进插件的 `models\` 目录，最终路径长这样：
+1. 打开仓库的 **Releases** 页面（右边栏），找到标题为「大肥鱼 LoRA v24（dsh-draw-meme 用）」的那个
+2. 下载 `dafeiyu_v24.safetensors`（约 456 MB，**不用解压**，它本身就是模型文件）
+3. 把它放进插件的 `models\` 目录，最终路径长这样：
 
 ```
 ...
 ode_modules\dsh-draw-meme\models\dafeiyu_v24.safetensors
 ```
 
-5. 重启 DSH（或等 12 分钟让常驻进程自己退掉）
+4. 重启 DSH（或等 12 分钟让常驻进程自己退掉）
 
 **文件名必须一字不差**是 `dafeiyu_v24.safetensors`，改了名插件就找不到。
 
